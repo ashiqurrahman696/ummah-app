@@ -41,6 +41,7 @@ const IslamicEvents = () => {
                     </CardContent>
                 </Card>)}
             </div>}
+            <p className="italic text-(--text-muted) mt-4"><strong>Note:</strong> {events?.note}</p>
         </main>
     );
 };

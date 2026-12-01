@@ -25,5 +25,6 @@ export interface Events {
         name: string,
         hijri_date: string,
     }
-    events: Event[]
+    events: Event[],
+    note: string
 }

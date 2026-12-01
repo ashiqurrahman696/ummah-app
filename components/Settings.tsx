@@ -67,8 +67,6 @@ const Settings = () => {
     const [tafsirKey, setTafsirKey] = useState<string>(getTafsirKey() as string);
     const [translation, setTranslation] = useState<string>(getTranslation() as string);
 
-    console.log(transliteration);
-
     return (
         <Drawer swipeDirection="right">
             <DrawerTrigger render={<Button className="fixed bottom-4 right-4 bg-(--bg-primary)" variant="outline" />}>
